@@ -46,3 +46,7 @@ raw-photos/
 # Claude Code notes (local only)
 CLAUDE.md
 CLAUDE*.md
+
+# Private source files (resume, portfolio deck, paper) and raw extracted images
+source/
+assets/deck-raw/
