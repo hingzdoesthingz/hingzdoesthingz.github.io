@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aaditya Hingoo — Mechanical Engineering</title>
-  <meta name="description" content="Aaditya Hingoo — Mechanical Engineering at Georgia Tech. Product design, DFM, FEA, and hands-on fabrication.">
+  <title>Aaditya Hingoo | Product Design Engineer</title>
+  <meta name="description" content="Aaditya Hingoo: Product Design Engineer for consumer hardware, robotics and wearables. M.Eng., UC Berkeley · B.S.M.E., Georgia Tech. Full-time from June 2027.">
+  <!-- TODO: add <meta property="og:image"> once a cleared project image is in assets/ -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -18,178 +19,222 @@
       <div class="id-row">
         <h1>Aaditya Hingoo</h1>
         <nav class="links">
-          <a href="resume.pdf" target="_blank" class="btn">Resume (PDF)</a>
-          <a href="mailto:ahingoo3@gatech.edu">ahingoo3@gatech.edu</a>
+          <!-- TODO: restore once resume.pdf is published (current PDF includes phone number):
+          <a href="resume.pdf" target="_blank" class="btn">Resume (PDF)</a> -->
+          <a href="mailto:ahingoo3@berkeley.edu">ahingoo3@berkeley.edu</a>
           <a href="https://linkedin.com/in/aadityahingoo" target="_blank">LinkedIn</a>
           <a href="https://github.com/hingzdoesthingz" target="_blank">GitHub</a>
         </nav>
       </div>
 
-      <p class="tagline">
-        B.S. Mechanical Engineering, Georgia Tech &nbsp;·&nbsp; [Class of 20XX]
-        &nbsp;·&nbsp; Seeking [Summer 2027 internship / co-op] in [product design / mechanical design]
-      </p>
-
-      <!-- One honest sentence beats a paragraph of adjectives. -->
-      <p class="bio">
-        [I like taking physical products from sketch to something that survives a factory and a user —
-        silicone, sheet metal, drivetrains, whatever the problem needs.]
-      </p>
+      <p class="headline">Product Design Engineer · Consumer Hardware, Robotics &amp; Wearables</p>
+      <p class="tagline">M.Eng. student, UC Berkeley &nbsp;·&nbsp; Full-time from June 2027 &nbsp;·&nbsp; Berkeley, CA</p>
 
       <dl class="skills">
-        <dt>CAD</dt>       <dd>SolidWorks, Siemens NX, GD&amp;T</dd>
-        <dt>Analysis</dt>  <dd>FEA (Altair HyperWorks), Python, parametric sizing / trade studies</dd>
-        <dt>Mfg</dt>       <dd>Compression molding, DFM, waterjet, laser cut, FDM, machining</dd>
-        <dt>Process</dt>   <dd>NPI, control plans, FA / RCA, APAC vendor management</dd>
+        <dt>CAD/CAE</dt>  <dd>SolidWorks, Siemens NX, PTC Creo, Fusion, Onshape, HyperWorks/Inspire, Keyence 3D, Ansys Multiphysics</dd>
+        <dt>Mfg</dt>      <dd>Injection/compression molding, CNC, waterjet, laser cutting, welding, SLS/3D printing, electronics</dd>
+        <dt>Code</dt>     <dd>Python, MATLAB, Arduino, LabVIEW, Linux, Git/GitHub, UR7e, TurtleBot, ROS 2</dd>
+        <dt>Methods</dt>  <dd>DFM, NPI, FAI/SPC, Cp/Cpk, failure analysis, PLM/PDM (Arena, Upchain), MEMS, user research, GD&amp;T</dd>
       </dl>
 
-      <p class="now"><span>Currently building:</span> [one line on whatever you're working on right now]</p>
+      <p class="now"><span>Currently working on:</span> a fly-inspired directional MEMS microphone, an Achilles strain-sensing wearable, roll-to-roll computed axial lithography, and TurtleBots that play tag.</p>
     </div>
   </header>
 
   <main class="wrap">
 
+    <p class="wip-note">This site is a work in progress. Photos and full write-ups are being added through December 2026.</p>
+
     <!-- ═══════════════════════════════════════════════════════
-         PROJECTS — each card: photo + problem / did / result.
+         FEATURED: card = problem / did / result.
          "Details" expands inline; no page loads.
          ═══════════════════════════════════════════════════════ -->
-    <h2 class="sec"><span>01</span> Projects</h2>
+    <h2 class="sec"><span>01</span> Featured work</h2>
 
     <!-- Backbone -->
+    <!-- TODO: images and QC flow held until cleared for public use (NDA) -->
     <article class="proj" id="backbone">
       <header class="proj-head">
-        <h3>Backbone Pro — Xbox Edition</h3>
-        <span class="meta">Internship · Backbone · Product Design Eng. · Fall 2024</span>
+        <h3>Backbone Pro | Xbox Edition</h3>
+        <span class="meta">Product Design Engineering Intern · Backbone Labs · Aug–Dec 2025</span>
       </header>
-      <div class="proj-body">
-        <figure class="ph">[ photo: membrane or controller teardown ]</figure>
-        <!-- <figure><img src="assets/backbone.jpg" alt="Silicone button membrane"></figure> -->
-        <dl class="spec">
-          <dt>Problem</dt><dd>[What was wrong / missing when you joined. One line.]</dd>
-          <dt>Did</dt><dd>Designed, validated, and qualified the compression-molded silicone button membrane from the ground up; ran DFM with APAC vendors and owned failure analysis.</dd>
-          <dt>Result</dt><dd>Shipped to market in a production controller. [Add a number: rev count, yield, test cycles passed.]</dd>
-        </dl>
-      </div>
-      <p class="chips"><span>Silicone molding</span><span>DFM</span><span>GD&amp;T</span><span>APAC vendor mgmt</span><span>FA / RCA</span><span>NPI control plans</span></p>
+      <dl class="spec">
+        <dt>Problem</dt><dd>Seamlessly integrate an Xbox status LED subsystem to resolve a late-breaking partner rejection, while leveraging the existing Backbone Pro platform to minimize cost and turnaround time.</dd>
+        <dt>Need</dt><dd>ID requirement: a pinhole light clearly visible in ambient sunlight, appearing ~0.7 mm in diameter, with no visible wet-out on the interior of the housings.</dd>
+        <dt>Did</dt><dd>Prototyped the compression-molded part with ID and EE/FW. Designed a new button membrane and dome sheet for the LED, with in-house and on-site force–displacement characterization to confirm button feel. Conducted DFM with APAC suppliers.</dd>
+        <dt>Result</dt><dd>Validated the new multi-cavity tool to Cpk ≥ 1.33 on critical dimensions. Organized in-house SLS printing and shipment of 7,000+ parts in two weeks for an on-site build.</dd>
+      </dl>
+      <p class="chips"><span>PTC Creo</span><span>Rapid prototyping</span><span>DFM/A</span><span>RSS tolerance analysis</span><span>Failure &amp; root cause analysis</span></p>
       <details>
-        <summary>Details: process, iterations, what went wrong</summary>
+        <summary>Details: concepts, prototyping, failure analysis</summary>
         <div class="log">
-          <p><b>Design decisions.</b> [Geometry, durometer, tolerances, and why.]</p>
-          <p><b>Iterations.</b> [How many tooling rounds, what changed each time.]</p>
-          <p><b>Validation.</b> [Tests run, pass/fail criteria you set.]</p>
-          <p><b>What went wrong.</b> [A real failure and how you root-caused it. This is the part that convinces people.]</p>
-          <p><b>Also owned.</b> NPI control plan and system-level specs for production handoff. [What it tracked, who used it.]</p>
-          <div class="ph-row"><figure class="ph sm">[ prototype ]</figure><figure class="ph sm">[ final part ]</figure></div>
+          <p><b>Concepts.</b> (1) Clear light guide + compression sleeve. (2) Compression sleeve as aperture, chosen for lower assembly risk at the same ID rating, trading off light efficiency. Presented design directions with lead time and cost estimates to leadership to down-select the final architecture.</p>
+          <p><b>Prototyping.</b> Laser-cut acrylic disks, heat shrink and electrical tape as light guides; an SMD LED source added to a dev board; resin prints (which showed light leakage); an 80A resin print with spray paint, marker and tape for opacity; tested against the existing Backbone Pro silicone membrane.</p>
+          <p><b>Failure analysis.</b> Led failure analysis for buttons in production units; corrected membrane Shore hardness and dome force specs.</p>
+          <p><b>NPI.</b> Worked with UXR, ID and vendors to set assembly-level specs and the control plan for the NPI program.</p>
         </div>
       </details>
     </article>
 
-    <!-- DRXC Ground Control Station -->
-    <article class="proj" id="drxc-gcs">
+    <!-- MEMS -->
+    <!-- TODO: add final results, figures and process flow after report (mid-Dec 2026) -->
+    <article class="proj" id="mems">
       <header class="proj-head">
-        <h3>Drone Ground Control Station</h3>
-        <span class="meta">DRXC · Competition team · 2024–25</span>
+        <h3><i>Ormia ochracea</i>-Inspired Directional MEMS Microphone <span class="tag">In progress</span></h3>
+        <span class="meta">Intro to MEMS · UC Berkeley · Oct 2026 – present · Solo</span>
       </header>
-      <div class="proj-body">
-        <figure class="ph">[ photo: GCS open in the field ]</figure>
-        <dl class="spec">
-          <dt>Problem</dt><dd>[Setup at competition took X min and gear lived in loose bins.]</dd>
-          <dt>Did</dt><dd>Designed and built a portable operations station inside a modular toolbox. 3D-printed, laser-cut, and waterjet parts integrated with the team's electronics.</dd>
-          <dt>Result</dt><dd>Competition setup time under 3 minutes.</dd>
-        </dl>
-      </div>
-      <p class="chips"><span>3D printing</span><span>Laser cut</span><span>Waterjet</span><span>Systems integration</span></p>
+      <dl class="spec">
+        <dt>Concept</dt><dd>Mimic the parasitoid fly's mechanically coupled eardrums: coupled diaphragms that amplify tiny inter-aural time differences for sound localization, with capacitive sensing.</dd>
+        <dt>Doing</dt><dd>Designing the device and a custom fabrication process. Simulating the coupled acoustic–structural response in Ansys to tune directional modes and capacitive sensing.</dd>
+        <dt>Status</dt><dd>Report and final figures due mid-December 2026.</dd>
+      </dl>
+      <p class="chips"><span>MEMS</span><span>Ansys Multiphysics</span><span>Bio-inspired design</span><span>Acoustics</span></p>
+    </article>
+
+    <!-- Achilles -->
+    <!-- TODO: confirm presentation of strain-gauge concept vs. string-pot prototype; add test data -->
+    <article class="proj" id="achilles">
+      <header class="proj-head">
+        <h3>Achilles Strain-Sensing Wearable <span class="tag">In progress</span></h3>
+        <span class="meta">Design for the Human Body · UC Berkeley · Oct 2026 – present · Team of 5</span>
+      </header>
+      <dl class="spec">
+        <dt>Problem</dt><dd>Achilles ruptures are hard to predict and often happen unexpectedly.</dd>
+        <dt>Goal</dt><dd>Measure Achilles tendon strain and strain rate at the back of the lower leg to estimate tendon-rupture risk in vivo.</dd>
+        <dt>Concept</dt><dd>Proposed a stretchy band in series with a stiff gauge carrier, extending low-cost strain gauge range by 10×, held by skin-safe adhesive patches at the heel and lower calf.</dd>
+        <dt>Built</dt><dd>A strap prototype with a string potentiometer measuring strain and strain rate.</dd>
+      </dl>
+      <p class="chips"><span>Wearables</span><span>Sensing</span><span>Human factors</span><span>Low-cost design</span></p>
+    </article>
+
+    <!-- DRXC -->
+    <article class="proj" id="drxc">
+      <header class="proj-head">
+        <h3>DRXC | Ground Control Station</h3>
+        <span class="meta">Ground System Responsible Engineer · DRXC, Georgia Tech · Sep 2024 – May 2025</span>
+      </header>
+      <dl class="spec">
+        <dt>Problem</dt><dd>Design and build a ground control station that withstands outdoor weather and enables setup and flight testing before and during the 2025 DBVF competition hosted by the Vertical Flight Society.</dd>
+        <dt>Did</dt><dd>Built a video box for FPV viewing without headsets for judges and team members, and a telemetry box with a built-in PC and dual monitors for navigation and autonomous runs, in rugged modular toolbox cases on a cart. Used rapid prototyping and iterative design to optimize user experience and robustness.</dd>
+        <dt>Result</dt><dd>Cut setup time to under 3 minutes.</dd>
+      </dl>
+      <p class="chips"><span>Fusion</span><span>Onshape</span><span>FDM printing</span><span>Laser cutting</span><span>Metal work</span><span>DFM/A</span><span>Electronics</span></p>
       <details>
-        <summary>Details: also wrote the motor sizing code</summary>
+        <summary>Details: power system, motor down-select</summary>
         <div class="log">
-          <p><b>Build.</b> [Layout constraints, mounting, cable management, power.]</p>
-          <p><b>Sizing code &amp; motor downselect.</b> Wrote parametric Python sizing code to score motor candidates against mission requirements and produced the team's downselect recommendation. [Link to repo / plot.]</p>
-          <p><b>What went wrong.</b> [ ]</p>
+          <p><b>Video box power.</b> Power-select switch between battery and 120 V wall supply; separate regulators (BECs) for the video receiver, DVR and monitor.</p>
+          <p><b>Motor down-select.</b> Down-selected drone motors by Kv rating and weight estimates through MATLAB iteration.</p>
         </div>
       </details>
     </article>
 
-    <!-- EcoCAR -->
-    <article class="proj" id="ecocar">
+    <!-- CEREAL -->
+    <article class="proj" id="cereal">
       <header class="proj-head">
-        <h3>EcoCAR: Front Cradle Motor Mounts &amp; Drivetrain</h3>
-        <span class="meta">EcoCAR EV Challenge · 2023–24</span>
+        <h3>Uncertainty-Aware Airfoil Lift Prediction</h3>
+        <span class="meta">Undergraduate Research Assistant · CEREAL Lab, Georgia Tech · Mar 2024 – May 2026</span>
       </header>
-      <div class="proj-body">
-        <figure class="ph">[ image: FEA contour plot or installed mount ]</figure>
-        <dl class="spec">
-          <dt>Problem</dt><dd>[Front EDU needed mounts that fit the cradle and survived X g load cases.]</dd>
-          <dt>Did</dt><dd>Designed waterjet sheet-metal motor mounts in Siemens NX and validated them with FEA in Altair HyperWorks. Also designed the rear halfshaft and ECU mount.</dd>
-          <dt>Result</dt><dd>[Safety factor / max stress vs. allowable; installed in vehicle?]</dd>
-        </dl>
-      </div>
-      <p class="chips"><span>Siemens NX</span><span>HyperWorks FEA</span><span>Sheet metal</span><span>Drivetrain</span><span>Packaging</span></p>
+      <dl class="spec">
+        <dt>Problem</dt><dd>Fewer pressure taps in wind tunnel tests saves cost, fits geometries with limited space for sensor lines, and reduces flow disturbance from tap holes, but makes lift harder to compute accurately.</dd>
+        <dt>Did</dt><dd>Used a Gaussian process model with an ML-based physics prior (Large Airfoil Model) in Python to produce uncertainty-aware airfoil lift (c<sub>l</sub>).</dd>
+        <dt>Result</dt><dd>5.02% c<sub>l</sub> error from only 6 of 31 pressure taps. First-author paper under review at <i>Open Transport</i>.</dd>
+      </dl>
+      <p class="chips"><span>Python</span><span>MATLAB</span><span>Bayesian inference</span><span>Gaussian processes</span><span>Aerodynamics</span></p>
       <details>
-        <summary>Details: halfshaft, ECU mount, FEA setup</summary>
+        <summary>Details: method and numbers</summary>
         <div class="log">
-          <p><b>FEA setup.</b> [Mesh, boundary conditions, load cases, convergence.]</p>
-          <p><b>Rear halfshaft.</b> [Challenge and what you delivered.]</p>
-          <p><b>ECU mount.</b> [Constraints, approach, how it was made.]</p>
+          <p><b>Paper.</b> "Uncertainty-aware Airfoil Lift Prediction from Sparse Pressure Measurements using Bayesian Inference." A. R. Hingoo, H. Lee, P. Seshadri, J. Rauleder. <i>Open Transport</i> (De Gruyter), under review.</p>
+          <p><b>Quadrature.</b> Compared trapezoidal, Simpson's and Gaussian quadrature for computing lift from discrete pressure data, using an XFOIL NACA 0024 case and a transonic Onera D case. Gaussian quadrature was most accurate; trapezoidal was the most robust fallback.</p>
+          <p><b>Covariance.</b> Propagated measurement uncertainty including sensor covariance, not just variance. Accounting for covariance reduced lift-coefficient variance by 19.7% (+10°) and 4.8% (−10°).</p>
+          <p><b>Physics-informed prior.</b> A Gaussian process with spatially varying hyperparameters and a prior from the Large Airfoil Model removes truncation error and folds in sensor covariance. From 6 of 31 taps: c<sub>l</sub> error of 5.02% (+10°) and 2.84% (−10°), vs. 36–82% for an uninformed GP, 38–89% for Simpson's and 38–52% for trapezoidal.</p>
+          <p><b>Data.</b> NACA 0023 finite wing (aspect ratio 6.13), 10 m/s, ±10° angle of attack, Georgia Tech Harper wind tunnel.</p>
         </div>
       </details>
-    </article>
-
-    <!-- Mycelium -->
-    <article class="proj" id="mycelium">
-      <header class="proj-head">
-        <h3>Mycelium Composites for Wind Turbine Blades</h3>
-        <span class="meta">Grand Challenges research · 2022–23</span>
-      </header>
-      <div class="proj-body">
-        <figure class="ph">[ photo: samples / test rig ]</figure>
-        <dl class="spec">
-          <dt>Problem</dt><dd>Balsa core in turbine blades is supply-limited. Could grown mycelium replace it?</dd>
-          <dt>Did</dt><dd>Grew Reishi mycelium on sawdust substrate and characterized it with compression and tensile testing. Also explored mycelium textiles.</dd>
-          <dt>Result</dt><dd>[Measured modulus / strength vs. balsa. A plain chart here is great.]</dd>
-        </dl>
-      </div>
-      <p class="chips"><span>Materials testing</span><span>Bio-composites</span><span>Data analysis</span></p>
     </article>
 
     <!-- ═══════════════════════════════════════════════════════
-         SIDE BUILDS — the nobody-asked-me-to projects.
-         These are what make the passion read as real.
+         MORE WORK: compact cards.
          ═══════════════════════════════════════════════════════ -->
-    <h2 class="sec"><span>02</span> Built for fun</h2>
+    <h2 class="sec"><span>02</span> More work</h2>
 
-    <div class="mini-grid">
-      <article class="mini">
-        <figure class="ph">[ photo ]</figure>
-        <h3>Coconut Shredder</h3>
-        <p>[What it does, how you made it, one interesting design problem.]</p>
-        <p class="chips"><span>Mechanism design</span><span>Fabrication</span></p>
+    <div class="grid">
+      <!-- TODO: confirm team, role and images for R2RCAL -->
+      <article class="card">
+        <h3>Roll-to-Roll Computed Axial Lithography <span class="tag">In progress</span></h3>
+        <p class="meta">M.Eng. Capstone · UC Berkeley · Sep 2026 – present</p>
+        <p>Developing in-situ print monitoring for tomographic additive manufacturing using color schlieren refractive index mapping. Investigating stacked-layer printing with cell-laden hydrogels to create vascular structures.</p>
       </article>
-      <article class="mini">
-        <figure class="ph">[ photo ]</figure>
-        <h3>Mouth Harp</h3>
-        <p>[Metalworking process, tools, and how it sounds.]</p>
-        <p class="chips"><span>Metal fab</span><span>Machining</span></p>
+
+      <!-- TODO: link github.com/hingzdoesthingz/eecs106a-fa26 once confirmed OK under course policy -->
+      <article class="card">
+        <h3>Turtle Tag <span class="tag">In progress</span></h3>
+        <p class="meta">Intro to Robotics · UC Berkeley · Nov 2026 – present</p>
+        <p>Programming TurtleBots to play tag using OpenCV, SLAM and PRM path planning with cameras and LiDAR.</p>
       </article>
+
+      <!-- TODO: photos and test results -->
+      <article class="card">
+        <h3>HapNav</h3>
+        <p class="meta">CREATE-X Capstone · Co-founder · Jan–May 2026</p>
+        <p>Interviewed 34 runners on safety and navigation, identifying the need for non-audiovisual navigation tools. Iterated on intuitive haptic signals for outdoor running, then architected, designed and manufactured a haptic wearable that guides runners without audiovisual interruption.</p>
+      </article>
+
+      <!-- TODO: confirm safety factors / install status; rear halfshaft and ECU mount not on resume -->
+      <article class="card">
+        <h3>EcoCAR EV Challenge</h3>
+        <p class="meta">Systems Design &amp; Integration Engineer · Aug 2023 – May 2024</p>
+        <p>Designed mounts for the front EDU, LV distribution and brake fluid tank in NX/Inspire; co-led front cradle FEA in HyperWorks; test-fit mounts on a 2023 Cadillac Lyriq.</p>
+      </article>
+
+      <article class="card">
+        <h3>Sweep &amp; Wingspan vs. Glideslope</h3>
+        <p class="meta">AE 3030 · Spring 2025</p>
+        <p>Parametric CAD and FDM-printed gliders with wingspans of 0.18, 0.24 and 0.30 m and sweep from 0 to 20°, with a lift-coefficient plot.</p>
+      </article>
+
+      <article class="card">
+        <h3>Coandă Effect Study</h3>
+        <p class="meta">ME 3440 · Fall 2024</p>
+        <p>Surface curvature vs. flow adhesion, with a predictive model.</p>
+      </article>
+
+      <article class="card">
+        <h3>Rocket Bike Concept Study</h3>
+        <p class="meta">ME 1670 · Spring 2023</p>
+        <p>Hand sketches and a SolidWorks exploded render.</p>
+      </article>
+
+      <article class="card">
+        <h3>Mycelium Composite Study</h3>
+        <p class="meta">Spring 2023</p>
+        <p>Reishi mycelium as a balsa core replacement; compression and tension testing.</p>
+      </article>
+
+      <!-- TODO: restore with photos
+      <article class="card"><h3>Coconut Shredder</h3></article>
+      <article class="card"><h3>Mouth Harp</h3></article>
+      <article class="card"><h3>ME 2110 Competition Robot</h3><p>Electromechanical competition robot, team of 4: laser-cut acrylic, pneumatics, solenoids.</p></article>
+      -->
     </div>
 
     <!-- ═══════════════════════════════════════════════════════
-         COURSEWORK — compact table, not a click-through.
+         EXPERIENCE & EDUCATION
          ═══════════════════════════════════════════════════════ -->
-    <h2 class="sec"><span>03</span> Course projects</h2>
+    <h2 class="sec"><span>03</span> Experience &amp; education</h2>
 
-    <table class="courses">
-      <tr><th>ME 2110</th><td>Creative Decisions &amp; Design</td><td>Electromechanical competition robot, team of 4: laser-cut acrylic, pneumatics, solenoids.</td></tr>
-      <tr><th>AE 3030</th><td>Aerodynamics</td><td>Parametric CAD and FDM gliders testing wingspan and sweep vs. glideslope. Zero sweep with large span glided shallowest.</td></tr>
-      <tr><th>ME 3440</th><td>Fluid Mechanics</td><td>Measured how surface curvature radius affects Coandă adhesion; built a predictive model from boundary-layer theory.</td></tr>
-      <tr><th>ME 4012</th><td>Motion Systems</td><td>[Design project or key takeaway.]</td></tr>
-      <tr><th>ME 1670</th><td>Intro to Eng. Design</td><td>Fully detailed rocket-powered motorcycle in SolidWorks: exploded assembly, drawings, renders.</td></tr>
+    <table class="timeline">
+      <tr><th>2026–27</th><td><b>UC Berkeley</b>: M.Eng., Mechanical Engineering, Product Design Concentration</td></tr>
+      <tr><th>2025</th><td><b>Backbone Labs</b>: Product Design Engineering Intern, Palo Alto</td></tr>
+      <tr><th>2024–26</th><td><b>Flowers Invention Studio, Georgia Tech</b>: Waterjet Master &amp; Prototyping Instructor. Mentored 3 waterjet apprentices to mastership, ran weekly after-hours training, tested students on 6 major tool groups, and managed waterjet maintenance and spares.</td></tr>
+      <tr><th>2024–26</th><td><b>CEREAL Lab, Georgia Tech</b>: Undergraduate Research Assistant</td></tr>
+      <tr><th>2022–26</th><td><b>Georgia Tech</b>: B.S., Mechanical Engineering, GPA 3.85/4.00</td></tr>
     </table>
 
   </main>
 
   <footer class="wrap">
-    <span>Aaditya Hingoo · <a href="mailto:ahingoo3@gatech.edu">ahingoo3@gatech.edu</a></span>
-    <span>Updated [Oct 2026]</span>
+    <span>Aaditya Hingoo · <a href="mailto:ahingoo3@berkeley.edu">ahingoo3@berkeley.edu</a></span>
+    <span>Updated December 2026</span>
   </footer>
 
 </body>
